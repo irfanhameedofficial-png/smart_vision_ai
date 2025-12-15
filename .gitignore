@@ -1,0 +1,8 @@
+coco_prepared_dataset/
+models/
+runs/
+smartvision_metrics/
+*.pyc
+__pycache__/
+saved_models/
+*.pt
